@@ -2,6 +2,7 @@
 [News](Forum-News)<br>
 [Features](Page-Features)<br>
 [Changelog](Page-Changelog)<br>
+[Credits](Page-Credits)<br>
 
 **[Community](Page-Forum)**<br>
 [Forum](Site-Forum)<br>
