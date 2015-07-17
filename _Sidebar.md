@@ -4,9 +4,9 @@
 [Changelog](Page-Changelog)<br>
 
 **[Community](Page-Forum)**<br>
-[Forum](Page-Forum)<br>
-[IRC](Page-IRC)<br>
-[Users](Page-Users)<br>
+[Forum](Site-Forum)<br>
+[IRC](Site-IRC)<br>
+[Users](Site-Users)<br>
 
 **[Download](Page-Download)**<br>
 [Windows](Page-Download-Windows)<br>
