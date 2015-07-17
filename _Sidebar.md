@@ -1,15 +1,15 @@
-**[Home](Home)**<br>
-[News](News)<br>
-[Features](Features)<br>
-[Changelog](Changelog)<br>
+**[Home](Page-Home)**<br>
+[News](Page-News)<br>
+[Features](Page-Features)<br>
+[Changelog](Page-Changelog)<br>
 
-**[Community](Community)**<br>
-[Forum](Forum)<br>
-[IRC](IRC)<br>
-[Users](Users)<br>
+**[Community](Page-Forum)**<br>
+[Forum](Page-Forum)<br>
+[IRC](Page-IRC)<br>
+[Users](Page-Users)<br>
 
-**[Download](Download)**<br>
-[Windows](Download-Windows)<br>
-[Linux](Download-Linux)<br>
+**[Download](Page-Download)**<br>
+[Windows](Page-Download-Windows)<br>
+[Linux](Page-Download-Linux)<br>
 
-**[Wiki](Wiki)**
+**[Wiki](Link-Wiki)**
