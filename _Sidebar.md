@@ -1,5 +1,5 @@
 **[Home](Page-Home)**<br>
-[News](Page-News)<br>
+[News](Forum-News)<br>
 [Features](Page-Features)<br>
 [Changelog](Page-Changelog)<br>
 
